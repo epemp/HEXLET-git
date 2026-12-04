@@ -1,3 +1,3 @@
-git is awesome!
+git is awesome! The string was changed!
 new line
 experiment with amend
